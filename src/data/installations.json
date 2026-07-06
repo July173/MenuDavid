@@ -1,0 +1,38 @@
+[
+  {
+    "id": "piscina-adultos",
+    "name": "Piscina Adultos",
+    "description": "Una piscina amplia y refrescante diseñada para el descanso y la recreación de los adultos, rodeada de cómodas asoleadoras y con servicio de bar directo.",
+    "image": "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "piscina-ninos",
+    "name": "Piscina Niños",
+    "description": "Un espacio seguro y divertido para los más pequeños, con profundidad controlada y juegos acuáticos para que disfruten del sol con total tranquilidad.",
+    "image": "https://images.unsplash.com/photo-1560089000-7433a4ebbd64?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "bolirana",
+    "name": "Juegos de Bolirana",
+    "description": "Nuestras tradicionales pistas de bolirana, ideales para disfrutar con amigos y familia mientras acompañas el juego con una cerveza fría o picada criolla.",
+    "image": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "cancha-futbol",
+    "name": "Cancha de Fútbol",
+    "description": "Cancha con césped sintético de excelente calidad y medidas ideales para torneos amistosos o partidos de fin de semana con amigos.",
+    "image": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "zonas-verdes",
+    "name": "Zonas Verdes",
+    "description": "Senderos rodeados de naturaleza, jardines florecidos y zonas de descanso ideales para caminar, tomar fotos o simplemente respirar aire puro.",
+    "image": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "restaurante",
+    "name": "Restaurante Campestre",
+    "description": "Nuestra zona de comedor principal, que combina la elegancia rústica con un ambiente abierto y fresco para saborear lo mejor de la cocina tradicional colombiana.",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=800"
+  }
+]

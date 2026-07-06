@@ -1,0 +1,441 @@
+{
+  "categories": [
+    {
+      "id": "entradas",
+      "name": "Entradas",
+      "tagline": "Para empezar con sabor",
+      "image": "https://images.unsplash.com/photo-1541532713592-79a0317b6b77?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "res",
+      "name": "Res",
+      "tagline": "Cortes jugosos al carbón",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "cerdo",
+      "name": "Cerdo",
+      "tagline": "El mejor sabor porcino",
+      "image": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "pollo",
+      "name": "Pollo",
+      "tagline": "Aves preparadas a la leña",
+      "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "mar-rio",
+      "name": "Mar y Río",
+      "tagline": "Delicias frescas del agua",
+      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "tardear",
+      "name": "Tardear San Diego",
+      "tagline": "Perfecto para compartir en la tarde",
+      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "infantil",
+      "name": "Menú Infantil",
+      "tagline": "Especial para los más pequeños",
+      "image": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "bebidas",
+      "name": "Bebidas",
+      "tagline": "Refrescantes y para todos los gustos",
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "adicionales",
+      "name": "Adicionales",
+      "tagline": "El complemento perfecto",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&q=80&w=800"
+    }
+  ],
+  "dishes": [
+    {
+      "id": "mini-san-diego",
+      "category": "entradas",
+      "name": "Mini San Diego",
+      "description": "Trío de mini hamburguesas gourmet elaboradas con carne de res seleccionada, vegetales frescos y queso fundido.",
+      "price": 19000,
+      "badge": "Recomendado",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "canastas-caribenas",
+      "category": "entradas",
+      "name": "Canastas Caribeñas",
+      "description": "Cuatro canastas de plátano dorado, rellenas de ceviche fresco de langostino, marinado con notas cítricas que evocan la esencia del Caribe.",
+      "price": 22000,
+      "badge": "Chef",
+      "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "chunchullos",
+      "category": "entradas",
+      "name": "Chunchullos",
+      "description": "200 g de chunchullo tostado, acompañado de papa criolla dorada, arepa tradicional y nuestra salsa de la casa.",
+      "price": 16000,
+      "badge": "Popular",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "patacona-chicharron",
+      "category": "entradas",
+      "name": "Patacona con chicharrón y guacamole",
+      "description": "Patacón crujiente de plátano verde con generoso chicharrón crocante y guacamole artesanal de la casa.",
+      "price": 15000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "churrasco",
+      "category": "res",
+      "name": "Churrasco",
+      "description": "350 g de lomo ancho seleccionado, jugosamente asado, acompañado de papas en casco doradas, ensalada fresca, chimichurri artesanal y guacamole cremoso.",
+      "price": 32000,
+      "badge": "Especialidad",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "baby-beef",
+      "category": "res",
+      "name": "BABY BEEF",
+      "description": "350 g de lomo biche acompañado de piña asada, papa en casco y ensalada fresca.",
+      "price": 37000,
+      "badge": "Premium",
+      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "parrillada-mixta",
+      "category": "res",
+      "name": "Parrillada mixta",
+      "description": "Selección de 150 g de res, cerdo y pechuga de pollo a la parrilla, acompañado de chorizo. Servida con papa salada, plátano maduro, yuca y guacamole fresco.",
+      "price": 40000,
+      "badge": "Para Compartir",
+      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "bandeja-paisa",
+      "category": "res",
+      "name": "Bandeja paisa de la casa",
+      "description": "Frijoles, arroz blanco y carne molida fina. Acompañada de chicharrón crocante, chorizo artesanal, huevo frito de granja, arepa de maíz y aguacate fresco.",
+      "price": 33000,
+      "badge": "Tradicional",
+      "image": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "sabor-del-valle",
+      "category": "cerdo",
+      "name": "El sabor del valle",
+      "description": "Chuleta de cerdo de 350 g a la plancha, acompañada de ensalada fresca y crujientes chips de plátano. Propuesta tropical con toque gourmet.",
+      "price": 35000,
+      "badge": "Recomendado",
+      "image": "https://images.unsplash.com/photo-1602489114774-bf83815b3c5a?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "lomo-cerdo",
+      "category": "cerdo",
+      "name": "Lomo de cerdo",
+      "description": "300 g de lomo de cerdo acompañado de papa francesa, arroz blanco y ensalada fresca.",
+      "price": 28000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "pig-ahumada",
+      "category": "cerdo",
+      "name": "Pig ahumada",
+      "description": "Costillas de cerdo ahumadas (300 g) bañadas en una exquisita salsa BBQ con notas cítricas de naranja, acompañadas de papas en casco y ensalada.",
+      "price": 26000,
+      "badge": "Chef",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "sancocho",
+      "category": "pollo",
+      "name": "Sancocho",
+      "description": "Sancocho preparado a leña, con pollo o gallina, acompañado de arroz blanco, aguacate fresco, ensalada del día y una tradicional copa de limonada.",
+      "price": 25000,
+      "badge": "Los Domingos",
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "pechuga-casa",
+      "category": "pollo",
+      "name": "Pechuga de la casa",
+      "description": "300 g de pechuga acompañada de una salsa de quesos, tocineta y maíz tierno más ensalada y plátano maduro.",
+      "price": 29000,
+      "badge": "Destacado",
+      "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "pechuga-plancha",
+      "category": "pollo",
+      "name": "Pechuga a la plancha",
+      "description": "300 g de pechuga acompañado de un tradicional aborrajado y ensalada fresca.",
+      "price": 25000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1306351114-c7b91f173426?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "mojarra-frita",
+      "category": "mar-rio",
+      "name": "Mojarra Frita",
+      "description": "500 g de mojarra acompañada de pataconas, arroz, ensalada y consomé de pescado.",
+      "price": 35000,
+      "badge": "Popular",
+      "image": "https://images.unsplash.com/photo-1535401991746-da3d9055713e?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "trucha-gourmet",
+      "category": "mar-rio",
+      "name": "Trucha Gourmet",
+      "description": "Trucha en corte mariposa marinada (400 g), acompañada de chips de plátano crocantes y ensalada fresca.",
+      "price": 45000,
+      "badge": "Chef",
+      "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "bocachico-villense",
+      "category": "mar-rio",
+      "name": "Bocachico Villense",
+      "description": "500 g de bocachico criollo acompañado de yuca, plátano, arroz y ensalada fresca.",
+      "price": 45000,
+      "badge": "Tradicional",
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "salmon-tierra",
+      "category": "mar-rio",
+      "name": "Salmón De Mi Tierra",
+      "description": "300 g de salmón a la plancha acompañado de una salsa de maracuyá salteada con camarones más ensalada, pataconas y salsa de ajo.",
+      "price": 48000,
+      "badge": "Premium",
+      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "picada-criolla",
+      "category": "tardear",
+      "name": "Picada Criolla",
+      "description": "Cerdo, pollo, res, morcilla, chorizo las brisas, con papa en casco, plátano maduro, papa criolla y chimichurri.",
+      "price": 35000,
+      "priceLarge": 65000,
+      "badge": "Para Compartir",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "hamburguesa-san-diego",
+      "category": "tardear",
+      "name": "Hamburguesa San Diego",
+      "description": "Pan brioche, carne de res, tocineta, queso cheddar fundido, vegetales frescos, aro de cebolla y papas a la francesa.",
+      "price": 25000,
+      "badge": "La Casa",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "choripapa",
+      "category": "tardear",
+      "name": "Choripapa",
+      "description": "Dos chorizos de las brisas, papa criolla, bañado en queso fundido.",
+      "price": 22000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "empanadas",
+      "category": "tardear",
+      "name": "Empanadas",
+      "description": "Empanadas crujientes tradicionales, acompañadas de salsa y guacamole (Precio por unidad).",
+      "price": 3000,
+      "badge": "Popular",
+      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "nuggets-pollo",
+      "category": "infantil",
+      "name": "Nuggets de pollo",
+      "description": "Crujientes nuggets acompañados de papas a la francesa, más juguito en caja.",
+      "price": 15000,
+      "badge": "Infantil",
+      "image": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "hot-dogs",
+      "category": "infantil",
+      "name": "Hot Dogs",
+      "description": "Salchicha americana, pan ripio, queso, papas ripio y jugo natural.",
+      "price": 15000,
+      "badge": "Infantil",
+      "image": "https://images.unsplash.com/photo-1619740455993-9e612b1af08a?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "sangrias-jarra",
+      "category": "bebidas",
+      "name": "Sangrías (Jarra)",
+      "description": "Receta especial de la casa con frutas frescas, vino seleccionado y notas cítricas.",
+      "price": 30000,
+      "priceHalf": 17000,
+      "badge": "Recomendado",
+      "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "jugos-naturales",
+      "category": "bebidas",
+      "name": "Jugos Naturales (Jarra)",
+      "description": "Frutas a elección: Cholupa, Maracuyá, Frutos Rojos, Mango, Guanábana o Limonada Natural.",
+      "price": 15000,
+      "badge": "Natural",
+      "image": "https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "cerveza",
+      "category": "bebidas",
+      "name": "Cerveza",
+      "description": "Cervezas nacionales e importadas bien frías.",
+      "price": 4000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1532634922-8fe0b757fb13?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "agua",
+      "category": "bebidas",
+      "name": "Agua Mineral",
+      "description": "Agua embotellada, con o sin gas.",
+      "price": 3000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1608885898957-a599fb18de37?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "gaseosa-15",
+      "category": "bebidas",
+      "name": "Gaseosa 1.5 L",
+      "description": "Gaseosa familiar ideal para acompañar tus platos fuertes.",
+      "price": 8000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "bretana",
+      "category": "bebidas",
+      "name": "Bretaña",
+      "description": "Bebida refrescante y gasificada.",
+      "price": 4000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1548965518-e1b9b1836104?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "gaseosa-pet",
+      "category": "bebidas",
+      "name": "Gaseosa PET",
+      "description": "Presentación personal.",
+      "price": 4000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "jugo-hit",
+      "category": "bebidas",
+      "name": "Jugo Hit",
+      "description": "Sabores surtidos.",
+      "price": 4000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1622597467836-f3285f2131b8?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "gatorade",
+      "category": "bebidas",
+      "name": "Gatorade",
+      "description": "Bebida hidratante para recuperar energías.",
+      "price": 5000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "sodas-italianas",
+      "category": "bebidas",
+      "name": "Sodas Italianas",
+      "description": "Saborizadas con almíbares premium de frutas: Frutos Rojos, Frutos Amarillos o Mango Biche.",
+      "price": 14000,
+      "badge": "Fresco",
+      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "limonadas",
+      "category": "bebidas",
+      "name": "Limonadas Especiales",
+      "description": "Recetas especiales de limón: Coco, Cerezada o Hierbabuena.",
+      "price": 14000,
+      "badge": "Favorito",
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "micheladas",
+      "category": "bebidas",
+      "name": "Micheladas Saborizadas",
+      "description": "Refrescantes micheladas. Sabores: Clásica, Mango Biche, Maracuyá o Frutos Rojos.",
+      "price": 14000,
+      "priceCorona": 18000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "adicional-arroz",
+      "category": "adicionales",
+      "name": "Arroz Blanco",
+      "description": "Porción de arroz blanco bien cocido.",
+      "price": 3000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1516685018646-549198525c1b?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "adicional-papa-criolla",
+      "category": "adicionales",
+      "name": "Papa Criolla",
+      "description": "Porción de papas criollas doradas y crujientes.",
+      "price": 4000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "adicional-francesa",
+      "category": "adicionales",
+      "name": "Papa A La Francesa",
+      "description": "Papas fritas tradicionales crujientes con sal.",
+      "price": 5000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "adicional-platano-maduro",
+      "category": "adicionales",
+      "name": "Plátano Maduro",
+      "description": "Porción de plátano maduro dulce frito.",
+      "price": 3000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "adicional-aborrajado",
+      "category": "adicionales",
+      "name": "Aborrajado Valluno",
+      "description": "Plátano maduro relleno de queso, rebozado y frito. Delicia típica del Valle.",
+      "price": 7000,
+      "badge": "Típico",
+      "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&q=80&w=500"
+    },
+    {
+      "id": "adicional-sopa",
+      "category": "adicionales",
+      "name": "Sopa de la Casa",
+      "description": "Porción de nuestra deliciosa sopa tradicional de la casa.",
+      "price": 6000,
+      "badge": null,
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&q=80&w=500"
+    }
+  ]
+}
