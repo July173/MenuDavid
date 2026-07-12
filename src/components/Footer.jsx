@@ -84,7 +84,7 @@ export default function Footer() {
                 <FacebookIcon className="w-5 h-5" />
               </a>
               <a 
-                href="mailto:contacto@sandiegoclub.com" 
+                href="mailto:contacto@fincasandiego.com" 
                 className="text-slate-400 hover:text-primary transition-colors duration-300"
                 aria-label="Email"
               >
@@ -126,15 +126,15 @@ export default function Footer() {
               <li className="flex items-start gap-2.5">
                 <Clock className="w-4 h-4 text-primary shrink-0 mt-0.5" />
                 <div>
-                  <p className="font-semibold text-slate-200">Viernes a Domingos</p>
-                  <p className="text-xs">11:00 AM - 8:00 PM</p>
+                  <p className="font-semibold text-slate-200">Martes a Domingo</p>
+                  <p className="text-xs">11:00 AM - 6:00 PM</p>
                 </div>
               </li>
               <li className="flex items-start gap-2.5">
                 <Clock className="w-4 h-4 text-primary shrink-0 mt-0.5" />
                 <div>
-                  <p className="font-semibold text-slate-200">Festivos</p>
-                  <p className="text-xs">11:00 AM - 7:00 PM</p>
+                  <p className="font-semibold text-slate-200">Lunes</p>
+                  <p className="text-xs">Cerrado (A menos que sea festivo: 11:00 AM - 6:00 PM)</p>
                 </div>
               </li>
             </ul>
@@ -167,7 +167,7 @@ export default function Footer() {
 
         {/* Copyright divider */}
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
-          <p>&copy; {currentYear} San Diego Restaurante & Club. Todos los derechos reservados.</p>
+          <p>&copy; {currentYear} San Diego Restaurante & Finca. Todos los derechos reservados.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <span className="hover:text-primary transition-colors duration-300 cursor-pointer">
               Términos y Condiciones

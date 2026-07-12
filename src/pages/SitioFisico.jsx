@@ -11,8 +11,8 @@ export default function SitioFisico() {
       <div className="relative h-[55vh] flex items-center justify-center overflow-hidden mb-16">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1920" 
-            alt="San Diego Club Campestre" 
+            src="/FondoDeSitio.jpeg" 
+            alt="San Diego Finca Campestre" 
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-bg-dark/90 via-bg-dark/75 to-bg-dark" />
@@ -45,10 +45,10 @@ export default function SitioFisico() {
             </h2>
             <div className="h-1 w-12 bg-primary" />
             <p className="text-slate-300 font-light leading-relaxed">
-              San Diego es un club recreativo y gastronómico pensado para que toda la familia disfrute de una experiencia completa. Ubicado en una zona privilegiada, te ofrecemos un escape del ruido de la ciudad sin alejarte demasiado.
+              San Diego es una finca recreativa y gastronómica pensada para que toda la familia disfrute de una experiencia completa. Ubicada en una zona privilegiada, te ofrecemos un escape del ruido de la ciudad sin alejarte demasiado.
             </p>
             <p className="text-slate-300 font-light leading-relaxed">
-              Disfruta de nuestros platos tradicionales, relájate en las piscinas, entrena en nuestra cancha o compite amistosamente en las pistas de bolirana. En San Diego, el plan perfecto está asegurado de viernes a domingos.
+              Disfruta de nuestros platos tradicionales, relájate en las piscinas o compite amistosamente en las pistas de bolirana. En San Diego, el plan perfecto está asegurado de martes a domingos.
             </p>
             
             {/* Quick checkmarks */}
@@ -96,7 +96,7 @@ export default function SitioFisico() {
               <div className="w-full aspect-video rounded-xl overflow-hidden border border-primary/20 bg-bg-accent shadow-md">
                 {mapEmbedUrl ? (
                   <iframe
-                    title="Ubicación San Diego Club"
+                    title="Ubicación San Diego Finca"
                     src={mapEmbedUrl}
                     width="100%"
                     height="100%"

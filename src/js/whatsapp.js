@@ -29,7 +29,7 @@ function createWhatsAppLink(text) {
  * @returns {string} Link
  */
 export function getWhatsAppGeneralLink() {
-  const text = '¡Hola San Diego! Me gustaría recibir más información sobre el restaurante y club, y realizar una reserva.';
+  const text = '¡Hola San Diego! Me gustaría recibir más información sobre el restaurante y finca, y realizar una reserva.';
   return createWhatsAppLink(text);
 }
 

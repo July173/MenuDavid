@@ -55,7 +55,7 @@ export default function Navbar() {
                 SAN DIEGO
               </span>
               <span className="text-[10px] tracking-[0.2em] text-slate-400 font-sans">
-                RESTAURANTE & CLUB
+                RESTAURANTE & FINCA
               </span>
             </div>
           </Link>

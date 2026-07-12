@@ -8,7 +8,7 @@ export default function Inicio() {
       {/* Background Hero Image with dark overlays */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=1920" 
+          src="/fondoComida.jpeg" 
           alt="Restaurante San Diego Background" 
           className="w-full h-full object-cover"
         />
@@ -23,7 +23,7 @@ export default function Inicio() {
           <div className="flex items-center justify-center gap-2">
             <span className="h-[1px] w-8 bg-primary" />
             <span className="text-xs font-bold tracking-[0.3em] text-primary uppercase font-sans">
-              RESTAURANTE & CLUB
+              RESTAURANTE & FINCA
             </span>
             <span className="h-[1px] w-8 bg-primary" />
           </div>
@@ -101,7 +101,7 @@ export default function Inicio() {
                 DIVERSIÓN
               </h3>
               <p className="text-sm text-slate-400 font-light leading-relaxed">
-                Piscinas para adultos y niños, bolirana, cancha de fútbol y espacios pensados para el disfrute de toda la familia.
+                Piscinas para adultos y niños, bolirana y espacios campestres pensados para el disfrute de toda la familia.
               </p>
             </div>
 
