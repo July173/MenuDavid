@@ -3,6 +3,44 @@ import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, Phone, UtensilsCrossed, MapPin, Compass } from 'lucide-react';
 import { getWhatsAppGeneralLink } from '../js/whatsapp';
 
+function FacebookIcon({ className }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      width="20"
+      height="20"
+      stroke="currentColor"
+      strokeWidth="2"
+      fill="none"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+    >
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+    </svg>
+  );
+}
+
+function InstagramIcon({ className }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      width="20"
+      height="20"
+      stroke="currentColor"
+      strokeWidth="2"
+      fill="none"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+    >
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+    </svg>
+  );
+}
+
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -80,6 +118,28 @@ export default function Navbar() {
                 </Link>
               );
             })}
+
+            {/* Social media icons */}
+            <div className="flex items-center space-x-3.5 border-l border-slate-700/60 pl-6 h-5">
+              <a 
+                href="https://www.instagram.com/san_diegofinca/?utm_source=ig_web_button_share_sheet" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-slate-400 hover:text-primary transition-colors duration-300"
+                aria-label="Instagram"
+              >
+                <InstagramIcon className="w-[18px] h-[18px]" />
+              </a>
+              <a 
+                href="https://www.facebook.com/share/14ictCJNF33/?mibextid=wwXIfr" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-slate-400 hover:text-primary transition-colors duration-300"
+                aria-label="Facebook"
+              >
+                <FacebookIcon className="w-[18px] h-[18px]" />
+              </a>
+            </div>
             
             {/* CTA Button */}
             <a
@@ -140,6 +200,28 @@ export default function Navbar() {
             >
               <Phone className="w-5 h-5" />
               RESERVAR POR WHATSAPP
+            </a>
+          </div>
+
+          {/* Mobile Social Links */}
+          <div className="flex justify-center gap-6 py-4 mt-2 border-t border-slate-800/60">
+            <a 
+              href="https://www.instagram.com/san_diegofinca/?utm_source=ig_web_button_share_sheet" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="text-slate-400 hover:text-primary transition-colors duration-300 flex items-center gap-2 text-sm font-semibold tracking-wide"
+            >
+              <InstagramIcon className="w-5 h-5" />
+              Instagram
+            </a>
+            <a 
+              href="https://www.facebook.com/share/14ictCJNF33/?mibextid=wwXIfr" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="text-slate-400 hover:text-primary transition-colors duration-300 flex items-center gap-2 text-sm font-semibold tracking-wide"
+            >
+              <FacebookIcon className="w-5 h-5" />
+              Facebook
             </a>
           </div>
         </div>

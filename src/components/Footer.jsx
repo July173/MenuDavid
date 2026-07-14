@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Phone, MapPin, Clock, Mail } from 'lucide-react';
+import { Phone, MapPin, Clock } from 'lucide-react';
 import { getWhatsAppGeneralLink } from '../js/whatsapp';
 
 function FacebookIcon({ className }) {
@@ -66,7 +66,7 @@ export default function Footer() {
             </p>
             <div className="flex space-x-4 pt-2">
               <a 
-                href="https://instagram.com" 
+                href="https://www.instagram.com/san_diegofinca/?utm_source=ig_web_button_share_sheet" 
                 target="_blank" 
                 rel="noreferrer" 
                 className="text-slate-400 hover:text-primary transition-colors duration-300"
@@ -75,20 +75,13 @@ export default function Footer() {
                 <InstagramIcon className="w-5 h-5" />
               </a>
               <a 
-                href="https://facebook.com" 
+                href="https://www.facebook.com/share/14ictCJNF33/?mibextid=wwXIfr" 
                 target="_blank" 
                 rel="noreferrer" 
                 className="text-slate-400 hover:text-primary transition-colors duration-300"
                 aria-label="Facebook"
               >
                 <FacebookIcon className="w-5 h-5" />
-              </a>
-              <a 
-                href="mailto:contacto@fincasandiego.com" 
-                className="text-slate-400 hover:text-primary transition-colors duration-300"
-                aria-label="Email"
-              >
-                <Mail className="w-5 h-5" />
               </a>
             </div>
           </div>
