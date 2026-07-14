@@ -63,7 +63,7 @@
       "description": "Trío de mini hamburguesas gourmet elaboradas con carne de res seleccionada, vegetales frescos y queso fundido.",
       "price": 19000,
       "badge": "Recomendado",
-      "image": "/Minisandiego.png"
+      "image": "/Minisandiego.jpeg"
     },
     {
       "id": "canastas-caribenas",
@@ -72,7 +72,7 @@
       "description": "Cuatro canastas de plátano dorado, rellenas de ceviche fresco de langostino, marinado con notas cítricas que evocan la esencia del Caribe.",
       "price": 22000,
       "badge": "Chef",
-      "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&q=80&w=500"
+      "image": "/CanastasCaribeñas.jpeg"
     },
     {
       "id": "chunchullos",
@@ -126,7 +126,7 @@
       "description": "Frijoles, arroz blanco y carne molida fina. Acompañada de chicharrón crocante, chorizo artesanal, huevo frito de granja, arepa de maíz y aguacate fresco.",
       "price": 33000,
       "badge": "Tradicional",
-      "image": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&q=80&w=500"
+      "image": "/BandejaPaisa.jpeg"
     },
     {
       "id": "sabor-del-valle",
@@ -151,9 +151,9 @@
       "category": "cerdo",
       "name": "Pig ahumada",
       "description": "Costillas de cerdo ahumadas (300 g) bañadas en una exquisita salsa BBQ con notas cítricas de naranja, acompañadas de papas en casco y ensalada.",
-      "price": 26000,
+      "price": 32000,
       "badge": "Chef",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=500"
+      "image": "/PigAhumada.jpeg"
     },
     {
       "id": "sancocho",
@@ -162,7 +162,7 @@
       "description": "Sancocho preparado a leña, con pollo o gallina, acompañado de arroz blanco, aguacate fresco, ensalada del día y una tradicional copa de limonada.",
       "price": 25000,
       "badge": "Los Domingos",
-      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&q=80&w=500"
+      "image": "/SancochoPollo.jpeg"
     },
     {
       "id": "pechuga-casa",
@@ -171,7 +171,7 @@
       "description": "300 g de pechuga acompañada de una salsa de quesos, tocineta y maíz tierno más ensalada y plátano maduro.",
       "price": 29000,
       "badge": "Destacado",
-      "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&q=80&w=500"
+      "image": "/PechugaDeLaCasa.jpeg"
     },
     {
       "id": "pechuga-plancha",
@@ -180,7 +180,7 @@
       "description": "300 g de pechuga acompañado de un tradicional aborrajado y ensalada fresca.",
       "price": 25000,
       "badge": null,
-      "image": "https://images.unsplash.com/photo-1306351114-c7b91f173426?auto=format&fit=crop&q=80&w=500"
+      "image": "/pechugaPlancha.jpeg"
     },
     {
       "id": "mojarra-frita",
@@ -189,7 +189,7 @@
       "description": "500 g de mojarra acompañada de pataconas, arroz, ensalada y consomé de pescado.",
       "price": 35000,
       "badge": "Popular",
-      "image": "https://images.unsplash.com/photo-1535401991746-da3d9055713e?auto=format&fit=crop&q=80&w=500"
+      "image": "/MojarraFrita.jpeg"
     },
     {
       "id": "trucha-gourmet",
@@ -198,7 +198,7 @@
       "description": "Trucha en corte mariposa marinada (400 g), acompañada de chips de plátano crocantes y ensalada fresca.",
       "price": 45000,
       "badge": "Chef",
-      "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&q=80&w=500"
+      "image": "/truchaGourmet.jpeg"
     },
     {
       "id": "bocachico-villense",
@@ -253,7 +253,7 @@
       "description": "Empanadas crujientes tradicionales, acompañadas de salsa y guacamole (Precio por unidad).",
       "price": 3000,
       "badge": "Popular",
-      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&q=80&w=500"
+      "image": "/empanadas.jpeg"
     },
     {
       "id": "nuggets-pollo",
@@ -269,7 +269,7 @@
       "category": "infantil",
       "name": "Hot Dogs",
       "description": "Salchicha americana, pan ripio, queso, papas ripio y jugo natural.",
-      "price": 15000,
+      "price": 18000,
       "badge": "Infantil",
       "image": "https://images.unsplash.com/photo-1619740455993-9e612b1af08a?auto=format&fit=crop&q=80&w=500"
     },
@@ -297,7 +297,7 @@
       "category": "bebidas",
       "name": "Cerveza",
       "description": "Cervezas nacionales e importadas bien frías.",
-      "price": 4000,
+      "price": 4500,
       "badge": null,
       "image": "https://images.unsplash.com/photo-1532634922-8fe0b757fb13?auto=format&fit=crop&q=80&w=500"
     },
@@ -360,25 +360,25 @@
       "category": "bebidas",
       "name": "Sodas Italianas",
       "description": "Saborizadas con almíbares premium de frutas: Frutos Rojos, Frutos Amarillos o Mango Biche.",
-      "price": 14000,
+      "price": 11000,
       "badge": "Fresco",
-      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=80&w=500"
+      "image": "/SodaFrutosRojos.jpeg"
     },
     {
       "id": "limonadas",
       "category": "bebidas",
       "name": "Limonadas Especiales",
       "description": "Recetas especiales de limón: Coco, Cerezada o Hierbabuena.",
-      "price": 14000,
+      "price": 13000,
       "badge": "Favorito",
-      "image": "/Cerezada.jpeg"
+      "image": "/LimonadaCoco.jpeg"
     },
     {
       "id": "micheladas",
       "category": "bebidas",
       "name": "Micheladas Saborizadas",
       "description": "Refrescantes micheladas. Sabores: Clásica, Mango Biche, Maracuyá o Frutos Rojos.",
-      "price": 14000,
+      "price": 10000,
       "priceCorona": 18000,
       "badge": null,
       "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&q=80&w=500"
