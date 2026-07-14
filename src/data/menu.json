@@ -371,7 +371,11 @@
       "description": "Recetas especiales de limón: Coco, Cerezada o Hierbabuena.",
       "price": 13000,
       "badge": "Favorito",
-      "image": "/LimonadaCoco.jpeg"
+      "image": "/LimonadaCoco.jpeg",
+      "images": [
+        "/LimonadaCoco.jpeg",
+        "/Cerezada.jpeg"
+      ]
     },
     {
       "id": "micheladas",
