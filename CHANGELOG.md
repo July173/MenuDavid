@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.1.3] - 2026-12-17
+### Changed
+- Actualizados 8 precios (9 valores) en `src/data/menu.json` y `src/data/heroSlides.js` de acuerdo con la carta física vigente: Churrasco (`$35.000`), BABY BEEF (`$39.000`), Bandeja paisa de la casa (`$35.000`), Pig ahumada (`$35.000`), Sancocho (`$28.000`), Pechuga de la casa (`$31.000`), Pechuga a la plancha (`$28.000`), Mojarra Frita (`$38.000`) y Picada Criolla (`$38.000` / `$68.000`).
+
 ## [2.1.2] - 2026-12-17
 ### Changed
 - Mapa principal actualizado en [SiteMapCard.jsx](src/components/SiteMapCard.jsx), [SitioFisico.jsx](src/pages/SitioFisico.jsx), `.env.example` y workflows CI/CD para usar el pin oficial de Google Maps **`Finca SAN Diego`** (`VITE_MAPS_FINCA_EMBED_URL`, `2.8657936, -75.2187618`), conservando el Street View del letrero de desvío en la pestaña **Letrero**.
