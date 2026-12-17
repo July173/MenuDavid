@@ -1,9 +1,9 @@
-/* Micro-interactions and animations */
+/* Micro-interactions, glass surfaces, and 3D hero depth helpers */
 
 @keyframes fadeInUp {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(18px);
   }
   to {
     opacity: 1;
@@ -20,27 +20,10 @@
   }
 }
 
-@keyframes pulseGold {
-  0%, 100% {
-    box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
-  }
-  50% {
-    box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
-  }
-}
-
-.animate-fade-in-up {
-  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-}
-
-.animate-fade-in {
-  animation: fadeIn 0.6s ease-out forwards;
-}
-
 @keyframes scaleUp {
   from {
     opacity: 0;
-    transform: scale(0.95);
+    transform: scale(0.96);
   }
   to {
     opacity: 1;
@@ -48,40 +31,77 @@
   }
 }
 
+.animate-fade-in-up {
+  animation: fadeInUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.35s ease-out both;
+}
+
 .animate-scale-up {
-  animation: scaleUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation: scaleUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
-.hover-glow-gold:hover {
-  animation: pulseGold 2s infinite;
-  border-color: var(--color-gold);
-}
-
-/* Glassmorphism styling */
+/* Specular glassmorphism cards */
 .glass-panel {
-  background: rgba(18, 24, 36, 0.7);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: rgba(18, 24, 36, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   border: var(--border-gold-accent);
 }
 
 .glass-panel-hover {
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .glass-panel-hover:hover {
-  background: rgba(27, 35, 54, 0.8);
-  border-color: rgba(212, 175, 55, 0.4);
+  background: rgba(27, 35, 54, 0.88);
+  border-color: rgba(212, 175, 55, 0.45);
   box-shadow: var(--shadow-premium), var(--shadow-gold-glow);
   transform: translateY(-4px);
 }
 
-/* Decorative divider line styling */
+/* Decorative horizontal divider */
 .gold-divider {
   height: 1px;
   background: linear-gradient(90deg, transparent, var(--color-gold) 50%, transparent);
 }
 
-.gold-border-decor {
-  border-image: linear-gradient(to right, transparent, var(--color-gold), transparent) 1;
+/* Hide horizontal scrollbar in scrollable pill strips without breaking touch drag */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* 3D Hero ambient radial stage glow */
+.hero-stage-shell {
+  background-color: var(--hero-stage);
+  transition: --hero-stage 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    --hero-glow 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    --hero-accent 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-stage-glow {
+  background: radial-gradient(
+    ellipse 62% 58% at 52% 48%,
+    color-mix(in srgb, var(--hero-glow) 68%, transparent) 0%,
+    color-mix(in srgb, var(--hero-stage) 88%, transparent) 55%,
+    var(--color-bg-dark) 100%
+  );
+}
+
+.hero-dish-shadow {
+  filter: drop-shadow(0 26px 32px rgba(8, 6, 4, 0.58));
+}
+
+.hero-side-shadow {
+  filter: drop-shadow(0 18px 22px rgba(8, 6, 4, 0.52));
 }
