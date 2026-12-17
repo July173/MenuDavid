@@ -1,6 +1,6 @@
 # San Diego | Restaurante & Finca (`MenuDavid`)
 
-Carta digital interactiva y página informativa para **San Diego Restaurante & Finca Campestre** (Sector El Caguán – Vía Rivera, Huila).
+Carta digital interactiva y página informativa para **San Diego Restaurante & Finca Campestre** (Caguán vía El Triunfo, Neiva, Huila, Colombia).
 
 ## Stack Técnico
 - **Frontend:** React 19 + Vite 8 + React Router DOM 7
@@ -26,7 +26,13 @@ npm run build    # Build de producción en dist/
 ## Estructura Modular
 - `src/data/` — Configuración del sitio (`siteConfig.js`), slides 3D (`heroSlides.js`), menú oficial (`menu.json`, 42 ítems) e instalaciones (`installations.json`).
 - `src/hooks/` — Contexto de comanda (`CartProvider`, `useCart`), slider (`useHeroSlider`) y paralaje 3D (`usePointerParallax`).
-- `src/js/` — Formateo COP, búsqueda normalizada y variantes (`menuHelper.js`), constructor de pedidos WhatsApp (`whatsapp.js`) y persistencia segura (`cartStorage.js`).
+- `src/js/` — Formateo COP, búsqueda normalizada y variantes (`menuHelper.js`), constructor de pedidos WhatsApp (`whatsapp.js`), resolución de rutas por subruta (`assetUrl.js`) y persistencia segura (`cartStorage.js`).
 - `src/components/hero/` — Hero 3D por capas con tipografía dividida (`HeroSplit3D`, `HeroDishLayers`, `HeroControls`).
-- `src/components/` — `Navbar`, `CategoryTabs`, `MenuCard`, `MenuLightbox`, `CartDrawer`, `HomeHighlights`, `Footer`, `LegalModal`.
+- `src/components/` — `Preloader`, `Navbar`, `CategoryTabs`, `MenuCard`, `MenuLightbox`, `CartDrawer`, `HomeHighlights`, `InstagramShowcase`, `SiteMapCard`, `Footer`, `LegalModal`.
 - `src/pages/` — `Inicio`, `Menu`, `SitioFisico`, `NotFound`.
+
+## Despliegue en GitHub Pages y CI/CD
+- Estrategia estricta de 3 ramas: `development` ➔ `qa` ➔ `master`.
+- `.github/workflows/ci.yml` valida pruebas, linter y build (`/` y subruta `/<repo>/`) en `development`, `qa` y `master`.
+- `.github/workflows/deploy-pages.yml` construye con `VITE_BASE_PATH=/<repo>/` (generando además `dist/404.html` como fallback SPA) y publica en GitHub Pages cuando la propietaria del repositorio habilita **Settings → Pages → Source: GitHub Actions**.
+- Configura opcionalmente las variables de repositorio en **Settings → Secrets and variables → Actions → Variables** (`VITE_WHATSAPP_NUMBER`, `VITE_MAPS_EMBED_URL`, `VITE_MAPS_DIRECT_URL`) para incluir el Street View del letrero en producción.

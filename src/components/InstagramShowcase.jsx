@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ExternalLink, Play, Image as ImageIcon } from 'lucide-react';
 import { SITE_CONFIG } from '../data/siteConfig';
+import { resolveAssetUrl } from '../js/assetUrl';
 import { InstagramIcon } from './SocialIcons';
 
 export default function InstagramShowcase() {
@@ -45,7 +46,7 @@ export default function InstagramShowcase() {
             ) : (
               <>
                 <img
-                  src={howToGetThere.previewImage}
+                  src={resolveAssetUrl(howToGetThere.previewImage)}
                   alt={howToGetThere.title}
                   className="w-full h-full object-cover"
                   loading="lazy"
@@ -102,7 +103,7 @@ export default function InstagramShowcase() {
             >
               <div className="relative w-full sm:w-44 aspect-[4/3] sm:aspect-auto shrink-0 bg-bg-dark overflow-hidden">
                 <img
-                  src={item.previewImage}
+                  src={resolveAssetUrl(item.previewImage)}
                   alt={item.title}
                   className="w-full h-full object-cover"
                   loading="lazy"

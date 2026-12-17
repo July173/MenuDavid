@@ -1,6 +1,7 @@
 import { useState, useEffect, useMemo } from 'react';
 import { MessageCircle, Maximize2, Plus, Check } from 'lucide-react';
 import { formatPrice, getDishVariants } from '../js/menuHelper';
+import { resolveAssetUrl } from '../js/assetUrl';
 import { getWhatsAppDishLink } from '../js/whatsapp';
 import { useCart } from '../hooks/useCart';
 import MenuLightbox from './MenuLightbox';
@@ -72,7 +73,7 @@ export default function MenuCard({ dish }) {
         {imageList.map((imgUrl, index) => (
           <img
             key={imgUrl}
-            src={imgUrl}
+            src={resolveAssetUrl(imgUrl)}
             alt={`${name} (${index + 1})`}
             className={`absolute inset-0 w-full h-full object-cover transition-all duration-700 ${
               index === currentImageIndex

@@ -27,7 +27,7 @@ function ScrollToTop() {
 export default function App() {
   return (
     <CartProvider>
-      <Router>
+      <Router basename={import.meta.env.BASE_URL}>
         <ScrollToTop />
         <Preloader />
         <div className="flex flex-col min-h-screen bg-bg-dark text-slate-100 font-sans selection:bg-primary/30">

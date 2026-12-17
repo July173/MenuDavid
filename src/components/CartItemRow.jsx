@@ -1,12 +1,13 @@
 import { Plus, Minus, Trash2 } from 'lucide-react';
 import { formatPrice } from '../js/menuHelper';
+import { resolveAssetUrl } from '../js/assetUrl';
 
 export default function CartItemRow({ item, onUpdateQuantity, onRemove }) {
   return (
     <div className="flex items-center gap-3 p-3 rounded-xl bg-bg-dark/70 border border-slate-800">
       {item.image && (
         <img
-          src={item.image}
+          src={resolveAssetUrl(item.image)}
           alt={item.name}
           className="w-16 h-16 rounded-lg object-cover shrink-0 border border-primary/20"
         />

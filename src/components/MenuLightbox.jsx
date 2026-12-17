@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { X, ChevronLeft, ChevronRight } from 'lucide-react';
 import { formatPrice } from '../js/menuHelper';
+import { resolveAssetUrl } from '../js/assetUrl';
 
 export default function MenuLightbox({
   isOpen,
@@ -52,7 +53,7 @@ export default function MenuLightbox({
       >
         <div className="relative flex items-center justify-center bg-bg-dark w-full">
           <img
-            src={images[activeIndex]}
+            src={resolveAssetUrl(images[activeIndex])}
             alt={name}
             className="max-w-full max-h-[68vh] object-contain"
           />

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Phone, MapPin, Clock, Mail, MessageCircle } from 'lucide-react';
 import { getWhatsAppGeneralLink } from '../js/whatsapp';
 import { SITE_CONFIG } from '../data/siteConfig';
+import { resolveAssetUrl } from '../js/assetUrl';
 import { FacebookIcon, InstagramIcon } from './SocialIcons';
 import LegalModal from './LegalModal';
 
@@ -20,7 +21,7 @@ export default function Footer() {
             <div className="flex items-center space-x-3">
               <div className="relative w-10 h-10 rounded-full overflow-hidden border border-primary/50 bg-white">
                 <img
-                  src={SITE_CONFIG.logoPath}
+                  src={resolveAssetUrl(SITE_CONFIG.logoPath)}
                   alt="San Diego Logo"
                   className="w-full h-full object-cover"
                 />

@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.1.1] - 2026-12-17
+### Added
+- Resolución universal de rutas públicas (`src/js/assetUrl.js`, `VITE_BASE_PATH`, `<BrowserRouter basename>`) y fallback SPA automático (`dist/404.html` desde `vite.config.js`) para funcionar tanto en raíz (`/`) como en subruta de GitHub Pages (`/MenuDavid/`).
+- Workflows de GitHub Actions: `.github/workflows/ci.yml` (`development`, `qa`, `master`) y `.github/workflows/deploy-pages.yml` (publicación a GitHub Pages).
+- Pruebas unitarias adicionales (`src/tests/assetUrl.test.js`) y documentación de despliegue en `README.md`.
+
 ## [2.1.0] - 2026-12-17
 ### Added
 - Pantalla de carga de marca (`Preloader.jsx`) con el emblema rojo/palmas oficial (`public/images/san-diego-emblem.webp`) respetando `prefers-reduced-motion`.

@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, Phone, UtensilsCrossed, MapPin, Compass, ShoppingBag } from 'lucide-react';
 import { getWhatsAppGeneralLink } from '../js/whatsapp';
 import { SITE_CONFIG } from '../data/siteConfig';
+import { resolveAssetUrl } from '../js/assetUrl';
 import { useCart } from '../hooks/useCart';
 import { FacebookIcon, InstagramIcon } from './SocialIcons';
 import MobileNavDrawer from './MobileNavDrawer';
@@ -45,7 +46,7 @@ export default function Navbar() {
           <Link to="/" className="flex items-center space-x-3 group shrink-0">
             <div className="relative w-11 h-11 rounded-full overflow-hidden border-2 border-primary/70 group-hover:border-primary transition-colors bg-white">
               <img
-                src={SITE_CONFIG.logoPath}
+                src={resolveAssetUrl(SITE_CONFIG.logoPath)}
                 alt="Logo San Diego Restaurante y Finca"
                 className="w-full h-full object-cover"
               />

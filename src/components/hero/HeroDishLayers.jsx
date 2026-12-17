@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { resolveAssetUrl } from '../../js/assetUrl';
 
 function useSlideMotion(ref, activeKey, direction, isReducedMotion, config) {
   const isFirstMount = useRef(true);
@@ -110,7 +111,7 @@ export default function HeroDishLayers({ slide, direction, isReducedMotion }) {
       >
         <img
           ref={sideRef}
-          src={slide.sideImage}
+          src={resolveAssetUrl(slide.sideImage)}
           alt={slide.sideAlt}
           className="w-full h-auto object-contain hero-side-shadow"
           fetchPriority="high"
@@ -127,7 +128,7 @@ export default function HeroDishLayers({ slide, direction, isReducedMotion }) {
       >
         <img
           ref={mainRef}
-          src={slide.mainImage}
+          src={resolveAssetUrl(slide.mainImage)}
           alt={slide.mainAlt}
           className="w-full h-auto max-h-[245px] sm:max-h-[310px] lg:max-h-[38svh] object-contain mx-auto hero-dish-shadow"
           fetchPriority="high"
@@ -155,7 +156,7 @@ export default function HeroDishLayers({ slide, direction, isReducedMotion }) {
       >
         <img
           ref={topPartRef}
-          src={slide.floatTopImage}
+          src={resolveAssetUrl(slide.floatTopImage)}
           alt=""
           aria-hidden="true"
           className="w-full h-auto object-contain hero-side-shadow opacity-95"
@@ -170,7 +171,7 @@ export default function HeroDishLayers({ slide, direction, isReducedMotion }) {
       >
         <img
           ref={bottomPartRef}
-          src={slide.floatBottomImage}
+          src={resolveAssetUrl(slide.floatBottomImage)}
           alt=""
           aria-hidden="true"
           className="w-full h-auto object-contain hero-side-shadow opacity-95"

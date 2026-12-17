@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { SITE_CONFIG } from '../data/siteConfig';
+import { resolveAssetUrl } from '../js/assetUrl';
 
 /**
  * Branded entrance preloader displaying the official San Diego emblem and logo.
@@ -56,7 +57,7 @@ export default function Preloader() {
       <div className="relative flex flex-col items-center gap-5 animate-scale-up text-center">
         <div className="relative w-32 h-32 sm:w-40 sm:h-40 rounded-3xl overflow-hidden border-2 border-primary/50 shadow-[0_0_50px_rgba(212,175,55,0.28)] bg-[#D91E2A]">
           <img
-            src={SITE_CONFIG.emblemPath}
+            src={resolveAssetUrl(SITE_CONFIG.emblemPath)}
             alt="Emblema San Diego Restaurante y Finca"
             className="w-full h-full object-cover"
           />

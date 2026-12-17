@@ -1,5 +1,6 @@
 import installationsData from '../data/installations.json';
 import { SITE_CONFIG } from '../data/siteConfig';
+import { resolveAssetUrl } from '../js/assetUrl';
 import { getWhatsAppGeneralLink, getWhatsAppInstallationLink } from '../js/whatsapp';
 import { Phone, CheckCircle, Clock } from 'lucide-react';
 import SiteMapCard from '../components/SiteMapCard';
@@ -14,7 +15,7 @@ export default function SitioFisico() {
       <section className="relative h-[52vh] min-h-[360px] flex items-center justify-center overflow-hidden mb-16">
         <div className="absolute inset-0 z-0">
           <img
-            src={SITE_CONFIG.siteHeroImage}
+            src={resolveAssetUrl(SITE_CONFIG.siteHeroImage)}
             alt="San Diego Finca Campestre"
             className="w-full h-full object-cover"
           />
@@ -102,7 +103,7 @@ export default function SitioFisico() {
             >
               <div className="w-full lg:w-1/2 aspect-[4/3] rounded-2xl overflow-hidden border border-primary/25 shadow-xl relative group shrink-0 bg-bg-card">
                 <img
-                  src={inst.image}
+                  src={resolveAssetUrl(inst.image)}
                   alt={inst.name}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   loading="lazy"
@@ -141,7 +142,7 @@ export default function SitioFisico() {
         <div className="relative rounded-3xl overflow-hidden py-14 px-6 sm:px-12 text-center border border-primary/25 shadow-2xl">
           <div className="absolute inset-0 z-0">
             <img
-              src="/images/stock/banner-eventos.webp"
+              src={resolveAssetUrl('/images/stock/banner-eventos.webp')}
               alt="Celebraciones y eventos en San Diego"
               className="w-full h-full object-cover opacity-20"
               loading="lazy"
