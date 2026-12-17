@@ -32,7 +32,7 @@ export const HERO_SLIDES = [
     titleTop: 'Bandeja Paisa',
     titleAccent: 'de la Casa',
     ingredients: 'Frijoles + Chicharrón + Chorizo artesanal + Huevo + Aguacate',
-    price: 33000,
+    price: 35000,
     tags: ['Tradicional', 'Incluye sopa'],
     wordBack: 'SAN',
     wordFront: 'DIEGO',

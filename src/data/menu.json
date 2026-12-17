@@ -97,7 +97,7 @@
       "category": "res",
       "name": "Churrasco",
       "description": "350 g de lomo ancho seleccionado, jugosamente asado, acompañado de papas en casco doradas, ensalada fresca, chimichurri artesanal y guacamole cremoso.",
-      "price": 32000,
+      "price": 35000,
       "badge": "Especialidad",
       "image": "/images/churrasco.webp"
     },
@@ -106,7 +106,7 @@
       "category": "res",
       "name": "BABY BEEF",
       "description": "350 g de lomo biche acompañado de piña asada, papa en casco y ensalada fresca.",
-      "price": 37000,
+      "price": 39000,
       "badge": "Premium",
       "image": "/images/BabyBeff.webp"
     },
@@ -124,7 +124,7 @@
       "category": "res",
       "name": "Bandeja paisa de la casa",
       "description": "Frijoles, arroz blanco y carne molida fina. Acompañada de chicharrón crocante, chorizo artesanal, huevo frito de granja, arepa de maíz y aguacate fresco.",
-      "price": 33000,
+      "price": 35000,
       "badge": "Tradicional",
       "image": "/images/BandejaPaisa.webp"
     },
@@ -151,7 +151,7 @@
       "category": "cerdo",
       "name": "Pig ahumada",
       "description": "Costillas de cerdo ahumadas (300 g) bañadas en una exquisita salsa BBQ con notas cítricas de naranja, acompañadas de papas en casco y ensalada.",
-      "price": 32000,
+      "price": 35000,
       "badge": "Chef",
       "image": "/images/PigAhumada.webp"
     },
@@ -160,7 +160,7 @@
       "category": "pollo",
       "name": "Sancocho",
       "description": "Sancocho preparado a leña, con pollo o gallina, acompañado de arroz blanco, aguacate fresco, ensalada del día y una tradicional copa de limonada.",
-      "price": 25000,
+      "price": 28000,
       "badge": "Los Domingos",
       "options": ["Pollo", "Gallina"],
       "image": "/images/SancochoPollo.webp"
@@ -170,7 +170,7 @@
       "category": "pollo",
       "name": "Pechuga de la casa",
       "description": "300 g de pechuga acompañada de una salsa de quesos, tocineta y maíz tierno más ensalada y plátano maduro.",
-      "price": 29000,
+      "price": 31000,
       "badge": "Destacado",
       "image": "/images/PechugaDeLaCasa.webp"
     },
@@ -179,7 +179,7 @@
       "category": "pollo",
       "name": "Pechuga a la plancha",
       "description": "300 g de pechuga acompañado de un tradicional aborrajado y ensalada fresca.",
-      "price": 25000,
+      "price": 28000,
       "badge": null,
       "image": "/images/pechugaPlancha.webp"
     },
@@ -188,7 +188,7 @@
       "category": "mar-rio",
       "name": "Mojarra Frita",
       "description": "500 g de mojarra acompañada de pataconas, arroz, ensalada y consomé de pescado.",
-      "price": 35000,
+      "price": 38000,
       "badge": "Popular",
       "image": "/images/MojarraFrita.webp"
     },
@@ -224,8 +224,8 @@
       "category": "tardear",
       "name": "Picada Criolla",
       "description": "Cerdo, pollo, res, morcilla, chorizo las brisas, con papa en casco, plátano maduro, papa criolla y chimichurri.",
-      "price": 35000,
-      "priceLarge": 65000,
+      "price": 38000,
+      "priceLarge": 68000,
       "badge": "Para Compartir",
       "image": "/images/picadaCriolla.webp"
     },
