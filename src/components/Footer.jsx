@@ -111,7 +111,7 @@ export default function Footer() {
                       rel="noopener noreferrer"
                       className="block text-xs text-primary hover:underline font-medium"
                     >
-                      Abrir letrero de ingreso en Maps
+                      Abrir Finca SAN Diego en Maps
                     </a>
                   )}
                 </div>

@@ -15,7 +15,7 @@ export const SITE_CONFIG = {
   menuNote: 'Todos los platos fuertes vienen acompañados con sopa de la casa.',
   addressLabel: 'Caguán vía El Triunfo, Neiva, Huila, Colombia',
   locationHint:
-    'El recorrido continúa hacia la finca justo en el punto del letrero de San Diego mostrado en la vista de mapa.',
+    'Ubicación exacta de Finca SAN Diego en el mapa, y en la pestaña "Letrero" puedes ver el aviso de desvío en Street View.',
   defaultRegionLabel: 'Huila, Colombia',
   email: 'salazarospinadavidsantiago@gmail.com',
   phoneDisplay: '+57 316 5179537',
