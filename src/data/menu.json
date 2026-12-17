@@ -245,7 +245,7 @@
       "description": "Dos chorizos de las brisas, papa criolla, bañado en queso fundido.",
       "price": 22000,
       "badge": null,
-      "image": "/images/stock/papas.webp"
+      "image": "/images/stock/choripapa.webp"
     },
     {
       "id": "empanadas",
@@ -320,7 +320,7 @@
       "description": "Gaseosa familiar ideal para acompañar tus platos fuertes.",
       "price": 8000,
       "badge": null,
-      "image": "/images/stock/gaseosa.webp"
+      "image": "/images/stock/gaseosa-15.webp"
     },
     {
       "id": "bretana",
@@ -338,7 +338,7 @@
       "description": "Presentación personal.",
       "price": 4000,
       "badge": null,
-      "image": "/images/stock/gaseosa.webp"
+      "image": "/images/stock/gaseosa-pet.webp"
     },
     {
       "id": "jugo-hit",
@@ -409,7 +409,7 @@
       "description": "Porción de papas criollas doradas y crujientes.",
       "price": 4000,
       "badge": null,
-      "image": "/images/stock/papas.webp"
+      "image": "/images/stock/papa-criolla.webp"
     },
     {
       "id": "adicional-francesa",
@@ -436,7 +436,7 @@
       "description": "Plátano maduro relleno de queso, rebozado y frito. Delicia típica del Valle.",
       "price": 7000,
       "badge": "Típico",
-      "image": "/images/stock/platano.webp"
+      "image": "/images/stock/aborrajado.webp"
     },
     {
       "id": "adicional-sopa",

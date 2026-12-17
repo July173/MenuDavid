@@ -9,16 +9,50 @@ export const SITE_CONFIG = {
   tagline:
     'Sabores auténticos de Colombia, piscinas y diversión campestre pensados para compartir en familia.',
   logoPath: '/logodavid.jpg',
+  emblemPath: '/images/san-diego-emblem.webp',
   heroFallbackImage: '/images/fondoComida.webp',
   siteHeroImage: '/images/FondoDeSitio.webp',
   menuNote: 'Todos los platos fuertes vienen acompañados con sopa de la casa.',
-  addressLabel: 'Sector El Caguán – Vía Rivera, Huila (ver letrero de ingreso en el mapa)',
+  addressLabel: 'Caguán vía El Triunfo, Neiva, Huila, Colombia',
   locationHint:
     'El recorrido continúa hacia la finca justo en el punto del letrero de San Diego mostrado en la vista de mapa.',
   defaultRegionLabel: 'Huila, Colombia',
+  email: 'salazarospinadavidsantiago@gmail.com',
+  phoneDisplay: '+57 316 5179537',
+  messengerLabel: 'balneario San Diego',
   social: {
     instagram: 'https://www.instagram.com/san_diegofinca/?utm_source=ig_web_button_share_sheet',
     facebook: 'https://www.facebook.com/share/14ictCJNF33/?mibextid=wwXIfr',
+  },
+  instagramHighlights: {
+    howToGetThere: {
+      title: '¿Cómo llegar a San Diego?',
+      description:
+        'Mira el recorrido real desde El Caguán vía El Triunfo hasta nuestro letrero de ingreso y parqueadero privado.',
+      url: 'https://www.instagram.com/reel/DgQFvdwxbQZ/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
+      embedUrl: 'https://www.instagram.com/reel/DgQFvdwxbQZ/embed/',
+      previewImage: '/images/ig/como-llegar.webp',
+    },
+    promos: [
+      {
+        id: 'promo-reel',
+        badge: 'Publicidad Oficial',
+        title: 'Vive la Experiencia San Diego',
+        description:
+          'Piscinas para adultos y niños, parrilla al carbón, platos típicos huilenses y descanso en familia.',
+        url: 'https://www.instagram.com/reel/DgQHN5kxRX1/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
+        previewImage: '/images/san-diego-emblem.webp',
+      },
+      {
+        id: 'carta-oficial-post',
+        badge: 'Carta & Novedades',
+        title: 'Nuestra Carta en Instagram',
+        description:
+          'Consulta las publicaciones oficiales de @san_diegofinca con platos destacados y temporada.',
+        url: 'https://www.instagram.com/p/DgQFgmjEUXP/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
+        previewImage: '/images/ig/carta-oficial.webp',
+      },
+    ],
   },
   schedules: [
     {

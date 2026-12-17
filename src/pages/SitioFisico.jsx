@@ -3,6 +3,7 @@ import { SITE_CONFIG } from '../data/siteConfig';
 import { getWhatsAppGeneralLink, getWhatsAppInstallationLink } from '../js/whatsapp';
 import { Phone, CheckCircle, Clock } from 'lucide-react';
 import SiteMapCard from '../components/SiteMapCard';
+import InstagramShowcase from '../components/InstagramShowcase';
 
 export default function SitioFisico() {
   const mapEmbedUrl = import.meta.env.VITE_MAPS_EMBED_URL;
@@ -76,6 +77,8 @@ export default function SitioFisico() {
           </div>
         </div>
       </section>
+
+      <InstagramShowcase />
 
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20 mb-24">
         <div className="text-center space-y-2 max-w-lg mx-auto">

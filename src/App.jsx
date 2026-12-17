@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { CartProvider } from './hooks/CartProvider';
 import Navbar from './components/Navbar';
+import Preloader from './components/Preloader';
 import Footer from './components/Footer';
 import CartDrawer from './components/CartDrawer';
 import Inicio from './pages/Inicio';
@@ -28,6 +29,7 @@ export default function App() {
     <CartProvider>
       <Router>
         <ScrollToTop />
+        <Preloader />
         <div className="flex flex-col min-h-screen bg-bg-dark text-slate-100 font-sans selection:bg-primary/30">
           <Navbar />
           <main className="flex-grow">

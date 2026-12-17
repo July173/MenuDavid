@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Phone, MapPin, Clock } from 'lucide-react';
+import { Phone, MapPin, Clock, Mail, MessageCircle } from 'lucide-react';
 import { getWhatsAppGeneralLink } from '../js/whatsapp';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { FacebookIcon, InstagramIcon } from './SocialIcons';
@@ -61,24 +61,17 @@ export default function Footer() {
               ENLACES
             </h4>
             <ul className="space-y-2.5 text-sm">
-              <li>
-                <Link to="/" className="text-slate-300 hover:text-primary transition-colors">
-                  Inicio
-                </Link>
-              </li>
-              <li>
-                <Link to="/menu" className="text-slate-300 hover:text-primary transition-colors">
-                  Nuestro Menú
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/sitio-fisico"
-                  className="text-slate-300 hover:text-primary transition-colors"
-                >
-                  Sitio Físico y Mapa
-                </Link>
-              </li>
+              {[
+                { to: '/', label: 'Inicio' },
+                { to: '/menu', label: 'Nuestro Menú' },
+                { to: '/sitio-fisico', label: 'Sitio Físico y Mapa' },
+              ].map((item) => (
+                <li key={item.to}>
+                  <Link to={item.to} className="text-slate-300 hover:text-primary transition-colors">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
@@ -130,7 +123,27 @@ export default function Footer() {
                   rel="noopener noreferrer"
                   className="hover:text-primary transition-colors"
                 >
-                  Pedir / Reservar por WhatsApp
+                  WhatsApp {SITE_CONFIG.phoneDisplay}
+                </a>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <Mail className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+                <a
+                  href={`mailto:${SITE_CONFIG.email}`}
+                  className="hover:text-primary transition-colors break-all"
+                >
+                  {SITE_CONFIG.email}
+                </a>
+              </li>
+              <li className="flex items-center gap-2.5">
+                <MessageCircle className="w-4 h-4 text-primary shrink-0" />
+                <a
+                  href={SITE_CONFIG.social.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-primary transition-colors"
+                >
+                  Messenger: {SITE_CONFIG.messengerLabel}
                 </a>
               </li>
             </ul>
@@ -143,30 +156,19 @@ export default function Footer() {
             &copy; {currentYear} San Diego Restaurante &amp; Finca. Todos los derechos reservados.
           </p>
           <div className="flex flex-wrap justify-center gap-6">
-            <button
-              type="button"
-              onClick={() =>
-                setLegalDoc({
-                  title: SITE_CONFIG.legal.termsTitle,
-                  sections: SITE_CONFIG.legal.termsSections,
-                })
-              }
-              className="hover:text-primary transition-colors cursor-pointer py-1"
-            >
-              Términos y Condiciones
-            </button>
-            <button
-              type="button"
-              onClick={() =>
-                setLegalDoc({
-                  title: SITE_CONFIG.legal.privacyTitle,
-                  sections: SITE_CONFIG.legal.privacySections,
-                })
-              }
-              className="hover:text-primary transition-colors cursor-pointer py-1"
-            >
-              Política de Privacidad
-            </button>
+            {[
+              { label: 'Términos y Condiciones', title: SITE_CONFIG.legal.termsTitle, sections: SITE_CONFIG.legal.termsSections },
+              { label: 'Política de Privacidad', title: SITE_CONFIG.legal.privacyTitle, sections: SITE_CONFIG.legal.privacySections },
+            ].map((doc) => (
+              <button
+                key={doc.label}
+                type="button"
+                onClick={() => setLegalDoc({ title: doc.title, sections: doc.sections })}
+                className="hover:text-primary transition-colors cursor-pointer py-1"
+              >
+                {doc.label}
+              </button>
+            ))}
           </div>
         </div>
       </div>
