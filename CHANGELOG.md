@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.1.2] - 2026-12-17
+### Changed
+- Mapa principal actualizado en [SiteMapCard.jsx](src/components/SiteMapCard.jsx), [SitioFisico.jsx](src/pages/SitioFisico.jsx), `.env.example` y workflows CI/CD para usar el pin oficial de Google Maps **`Finca SAN Diego`** (`VITE_MAPS_FINCA_EMBED_URL`, `2.8657936, -75.2187618`), conservando el Street View del letrero de desvío en la pestaña **Letrero**.
+- Actualizadas las fotos `.webp` de bebidas colombianas reales en `public/images/stock/`: `Jugos Naturales` (jarra natural), `Jugo Hit` (Lulo, Mango, Mora y Tropical), `Cerveza` (Club Colombia Dorada y Águila), `Agua Mineral` (Agua Cristal sobre pizarra oscura) y `Bretaña` (botella fría Postobón con vaso y limón).
+
 ## [2.1.1] - 2026-12-17
 ### Added
 - Resolución universal de rutas públicas (`src/js/assetUrl.js`, `VITE_BASE_PATH`, `<BrowserRouter basename>`) y fallback SPA automático (`dist/404.html` desde `vite.config.js`) para funcionar tanto en raíz (`/`) como en subruta de GitHub Pages (`/MenuDavid/`).

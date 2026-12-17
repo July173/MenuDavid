@@ -37,6 +37,7 @@ jobs:
         run: npm run build
         env:
           VITE_WHATSAPP_NUMBER: ${{ vars.VITE_WHATSAPP_NUMBER }}
+          VITE_MAPS_FINCA_EMBED_URL: ${{ vars.VITE_MAPS_FINCA_EMBED_URL }}
           VITE_MAPS_EMBED_URL: ${{ vars.VITE_MAPS_EMBED_URL }}
           VITE_MAPS_DIRECT_URL: ${{ vars.VITE_MAPS_DIRECT_URL }}
 
@@ -45,5 +46,6 @@ jobs:
         env:
           VITE_BASE_PATH: /${{ github.event.repository.name }}/
           VITE_WHATSAPP_NUMBER: ${{ vars.VITE_WHATSAPP_NUMBER }}
+          VITE_MAPS_FINCA_EMBED_URL: ${{ vars.VITE_MAPS_FINCA_EMBED_URL }}
           VITE_MAPS_EMBED_URL: ${{ vars.VITE_MAPS_EMBED_URL }}
           VITE_MAPS_DIRECT_URL: ${{ vars.VITE_MAPS_DIRECT_URL }}

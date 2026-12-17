@@ -8,6 +8,7 @@ import InstagramShowcase from '../components/InstagramShowcase';
 
 export default function SitioFisico() {
   const mapEmbedUrl = import.meta.env.VITE_MAPS_EMBED_URL;
+  const fincaMapEmbedUrl = import.meta.env.VITE_MAPS_FINCA_EMBED_URL;
   const directMapUrl = import.meta.env.VITE_MAPS_DIRECT_URL;
 
   return (
@@ -74,7 +75,11 @@ export default function SitioFisico() {
           </div>
 
           <div className="lg:col-span-6 flex flex-col">
-            <SiteMapCard mapEmbedUrl={mapEmbedUrl} directMapUrl={directMapUrl} />
+            <SiteMapCard
+              fincaMapEmbedUrl={fincaMapEmbedUrl}
+              mapEmbedUrl={mapEmbedUrl}
+              directMapUrl={directMapUrl}
+            />
           </div>
         </div>
       </section>
