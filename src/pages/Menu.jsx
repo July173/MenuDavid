@@ -1,34 +1,19 @@
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect } from 'react';
+import { Search, X } from 'lucide-react';
 import menuData from '../data/menu.json';
+import { SITE_CONFIG } from '../data/siteConfig';
 import MenuCard from '../components/MenuCard';
+import CategoryTabs from '../components/CategoryTabs';
 import { filterDishesByCategory, searchDishes } from '../js/menuHelper';
-import { Search, ChevronDown, Check } from 'lucide-react';
 
 export default function Menu() {
-  const [activeCategory, setActiveCategory] = useState('entradas');
+  const [activeCategory, setActiveCategory] = useState(menuData.categories[0]?.id ?? 'entradas');
   const [searchQuery, setSearchQuery] = useState('');
-  const [isSticky, setIsSticky] = useState(false);
-  const categoriesRef = useRef(null);
-  const sectionsRef = useRef({});
 
-  // Monitor scroll to stick the category bar and highlight the active section
   useEffect(() => {
-    const categoriesBar = categoriesRef.current;
-    if (!categoriesBar) return;
-
-    const initialTop = categoriesBar.getBoundingClientRect().top + window.scrollY - 80;
-
+    if (searchQuery) return;
     const handleScroll = () => {
-      // Sticky check
-      if (window.scrollY >= initialTop) {
-        setIsSticky(true);
-      } else {
-        setIsSticky(false);
-      }
-
-      // Active category section highlight during scroll
-      const scrollPosition = window.scrollY + 200;
-      
+      const scrollPosition = window.scrollY + 210;
       for (const category of menuData.categories) {
         const element = document.getElementById(category.id);
         if (element) {
@@ -42,131 +27,113 @@ export default function Menu() {
       }
     };
 
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+  }, [searchQuery]);
 
   const handleCategoryClick = (categoryId) => {
     setActiveCategory(categoryId);
     const element = document.getElementById(categoryId);
-    if (element) {
-      const offset = 140; // Height of sticky elements
-      const bodyRect = document.body.getBoundingClientRect().top;
-      const elementRect = element.getBoundingClientRect().top;
-      const elementPosition = elementRect - bodyRect;
-      const offsetPosition = elementPosition - offset;
-
-      window.scrollTo({
-        top: offsetPosition,
-        behavior: 'smooth'
-      });
-    }
+    if (!element) return;
+    const offset = 148;
+    const y = element.getBoundingClientRect().top + window.scrollY - offset;
+    window.scrollTo({ top: y, behavior: 'smooth' });
   };
 
-  // Filtered dishes when searching
-  const searchedDishes = searchQuery 
+  const searchedDishes = searchQuery
     ? searchDishes(menuData.dishes, searchQuery)
     : menuData.dishes;
 
   return (
     <div className="bg-bg-dark min-h-screen pt-24 pb-20">
-      {/* Menu Header Hero */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-8 text-center">
-        <div className="max-w-2xl mx-auto space-y-4">
-          <div className="flex items-center justify-center gap-1.5">
+      {/* Menu Header */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-8 text-center">
+        <div className="max-w-2xl mx-auto space-y-3">
+          <div className="flex items-center justify-center gap-2">
             <span className="h-[1px] w-6 bg-primary" />
             <span className="text-xs font-bold tracking-[0.25em] text-primary uppercase font-sans">
-              CARTA
+              CARTA OFICIAL
             </span>
             <span className="h-[1px] w-6 bg-primary" />
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold font-serif text-slate-100">
-            Nuestro <span className="text-primary italic">Menú</span>
+            Nuestro Menú
           </h1>
-          <p className="text-sm sm:text-base text-slate-400 font-light leading-relaxed">
-            Sabores auténticos de Colombia preparados con ingredientes frescos y recetas de tradición.
+          <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
+            Sabores auténticos preparados al momento con recetas de tradición. Elige tus platos y
+            arma tu comanda completa para WhatsApp.
           </p>
         </div>
       </div>
 
-      {/* Search and Filters Bar */}
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
+      {/* Buscador */}
+      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
         <div className="relative">
-          <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-500" />
+          <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-400" />
           <input
-            type="text"
-            placeholder="Buscar plato o ingrediente... (ej. Hamburguesa, patacón)"
+            type="search"
+            aria-label="Buscar plato o ingrediente en el menú"
+            placeholder="Buscar plato o ingrediente... (ej. Hamburguesa, patacón, salmón)"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full pl-12 pr-4 py-3.5 bg-bg-card border border-primary/20 hover:border-primary/40 focus:border-primary focus:outline-none rounded-xl text-slate-200 placeholder-slate-500 text-sm font-sans transition-all duration-300 shadow-lg"
+            className="w-full pl-12 pr-12 py-3.5 bg-bg-card border border-primary/25 hover:border-primary/45 focus:border-primary focus:outline-none rounded-xl text-slate-100 placeholder-slate-400 text-sm font-sans transition-colors shadow-lg"
           />
+          {searchQuery && (
+            <button
+              type="button"
+              onClick={() => setSearchQuery('')}
+              aria-label="Limpiar búsqueda"
+              className="absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-lg text-slate-400 hover:text-primary flex items-center justify-center cursor-pointer"
+            >
+              <X className="w-4 h-4" />
+            </button>
+          )}
         </div>
       </div>
 
-      {/* Sticky Category Scroller */}
+      {/* Tabs fijas con subrayado dorado deslizante */}
       {!searchQuery && (
-        <div 
-          ref={categoriesRef}
-          className={`z-40 transition-all duration-300 ${
-            isSticky 
-              ? 'fixed top-[79px] left-0 right-0 bg-bg-dark/95 backdrop-blur-md border-b border-primary/20 py-3 shadow-md' 
-              : 'relative mb-12 border-y border-slate-800/60 py-4'
-          }`}
-        >
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="flex space-x-6 overflow-x-auto scrollbar-hide py-1 px-2 mask-image">
-              {menuData.categories.map((category) => (
-                <button
-                  key={category.id}
-                  onClick={() => handleCategoryClick(category.id)}
-                  className={`text-xs font-bold tracking-wider font-sans whitespace-nowrap px-4 py-2 rounded-full transition-all duration-300 uppercase ${
-                    activeCategory === category.id
-                      ? 'bg-primary text-bg-dark shadow-md shadow-primary/20'
-                      : 'text-slate-400 hover:text-primary hover:bg-bg-accent/40'
-                  }`}
-                >
-                  {category.name}
-                </button>
-              ))}
-            </div>
-          </div>
-        </div>
+        <CategoryTabs
+          categories={menuData.categories}
+          activeCategory={activeCategory}
+          onSelectCategory={handleCategoryClick}
+        />
       )}
 
-      {/* Menu Categories and Dishes Grid */}
+      {/* Listado de platos */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         {searchQuery ? (
-          /* Search Results Layout */
           <div className="space-y-6">
-            <h2 className="text-xl font-serif text-slate-300">
+            <h2 className="text-xl font-serif text-slate-200">
               Resultados de búsqueda ({searchedDishes.length})
             </h2>
             {searchedDishes.length > 0 ? (
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
                 {searchedDishes.map((dish) => (
                   <MenuCard key={dish.id} dish={dish} />
                 ))}
               </div>
             ) : (
-              <div className="text-center py-16 bg-bg-card rounded-2xl border border-dashed border-slate-800">
-                <p className="text-slate-400 font-light">No encontramos platos que coincidan con tu búsqueda.</p>
+              <div className="text-center py-14 px-4 bg-bg-card rounded-2xl border border-dashed border-slate-700 space-y-3">
+                <p className="text-slate-300">No encontramos platos que coincidan con tu búsqueda.</p>
+                <button
+                  type="button"
+                  onClick={() => setSearchQuery('')}
+                  className="px-4 py-2 rounded-lg bg-primary text-bg-dark text-xs font-bold uppercase cursor-pointer"
+                >
+                  Ver toda la carta
+                </button>
               </div>
             )}
           </div>
         ) : (
-          /* Structured Categories Layout */
           menuData.categories.map((category, catIdx) => {
             const dishes = filterDishesByCategory(menuData.dishes, category.id);
             if (dishes.length === 0) return null;
 
             return (
-              <section 
-                key={category.id} 
-                id={category.id}
-                className="scroll-mt-36"
-              >
-                {/* Category Header */}
-                <div className="flex flex-col md:flex-row items-start md:items-end justify-between border-b border-slate-800 pb-4 mb-8 gap-4">
+              <section key={category.id} id={category.id} className="scroll-mt-40">
+                <div className="flex flex-col md:flex-row items-start md:items-end justify-between border-b border-slate-800 pb-4 mb-8 gap-3">
                   <div>
                     <span className="text-xs font-bold tracking-[0.2em] text-primary uppercase font-sans">
                       {category.tagline}
@@ -175,14 +142,15 @@ export default function Menu() {
                       {category.name}
                     </h2>
                   </div>
-                  {/* Decorative index indicator */}
-                  <span className="text-5xl font-serif text-slate-800 font-bold hidden md:inline select-none leading-none">
+                  <span
+                    aria-hidden="true"
+                    className="text-5xl font-serif text-slate-800 font-bold hidden md:inline select-none leading-none"
+                  >
                     {String(catIdx + 1).padStart(2, '0')}
                   </span>
                 </div>
 
-                {/* Dishes Grid */}
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
                   {dishes.map((dish) => (
                     <MenuCard key={dish.id} dish={dish} />
                   ))}
@@ -193,11 +161,11 @@ export default function Menu() {
         )}
       </div>
 
-      {/* Food Accompaniment Notice */}
+      {/* Nota de acompañamiento */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 text-center">
-        <div className="p-6 rounded-2xl bg-primary/5 border border-primary/20 inline-block">
-          <p className="text-sm text-primary font-medium tracking-wide">
-            💡 NOTA: TODOS LOS PLATOS FUERTES VIENEN ACOMPAÑADOS CON SOPA DE LA CASA
+        <div className="p-6 rounded-2xl bg-primary/10 border border-primary/25 inline-block">
+          <p className="text-xs sm:text-sm text-primary-light font-semibold tracking-wide uppercase">
+            Nota: {SITE_CONFIG.menuNote}
           </p>
         </div>
       </div>
