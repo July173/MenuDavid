@@ -3,30 +3,30 @@
     "id": "piscina-adultos",
     "name": "Piscina Adultos",
     "description": "Una piscina amplia y refrescante diseñada para el descanso y la recreación de los adultos, rodeada de cómodas asoleadoras y con servicio de bar directo.",
-    "image": "/piscinaAdultos.jpeg"
+    "image": "/images/piscinaAdultos.webp"
   },
   {
     "id": "piscina-ninos",
     "name": "Piscina Niños",
     "description": "Un espacio seguro y divertido para los más pequeños, con profundidad controlada y juegos acuáticos para que disfruten del sol con total tranquilidad.",
-    "image": "/piscinaNiños.jpeg"
+    "image": "/images/piscinaNinos.webp"
   },
   {
     "id": "bolirana",
     "name": "Juegos de Bolirana",
     "description": "Nuestras tradicionales pistas de bolirana, ideales para disfrutar con amigos y familia mientras acompañas el juego con una cerveza fría o picada criolla.",
-    "image": "/bolirana.jpeg"
+    "image": "/images/bolirana.webp"
   },
   {
     "id": "zonas-verdes",
     "name": "Zonas Verdes",
     "description": "Senderos rodeados de naturaleza, jardines florecidos y zonas de descanso ideales para caminar, tomar fotos o simplemente respirar aire puro.",
-    "image": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&q=80&w=800"
+    "image": "/images/stock/zonas-verdes.webp"
   },
   {
     "id": "restaurante",
     "name": "Restaurante Campestre",
     "description": "Nuestra zona de comedor principal, que combina la elegancia rústica con un ambiente abierto y fresco para saborear lo mejor de la cocina tradicional colombiana.",
-    "image": "/Restaurante.jpeg"
+    "image": "/images/Restaurante.webp"
   }
 ]

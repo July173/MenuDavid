@@ -1,42 +1,81 @@
 /**
- * Helper functions for menu data manipulation and formatting
+ * Helper functions for menu data manipulation, normalization, and formatting.
  */
 
+function normalizeText(value) {
+  return String(value ?? '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
+}
+
 /**
- * Formats a number price into Colombian Pesos layout (e.g., 19000 -> $19.000)
- * @param {number} price Price value
- * @returns {string} Formatted price
+ * Formats a numeric price into Colombian Pesos layout (e.g., 19000 -> $19.000).
+ * @param {number|string|null|undefined} price
+ * @returns {string}
  */
 export function formatPrice(price) {
-  if (price === undefined || price === null) return '';
-  return `$${Number(price).toLocaleString('es-CO')}`;
+  if (price === undefined || price === null || price === '') return '';
+  const numeric = Number(price);
+  if (!Number.isFinite(numeric)) return '';
+  return `$${numeric.toLocaleString('es-CO')}`;
 }
 
 /**
- * Filters the dishes array by category identifier
- * @param {Array} dishes Array of all dishes
- * @param {string} categoryId Category ID to filter by
- * @returns {Array} Filtered list of dishes
+ * Filters dishes by category identifier.
+ * @param {Array} dishes
+ * @param {string} categoryId
+ * @returns {Array}
  */
 export function filterDishesByCategory(dishes, categoryId) {
-  if (!dishes) return [];
+  if (!Array.isArray(dishes)) return [];
   if (!categoryId || categoryId === 'all') return dishes;
-  return dishes.filter(dish => dish.category === categoryId);
+  return dishes.filter((dish) => dish.category === categoryId);
 }
 
 /**
- * Searches dishes by query matching name or description (case insensitive)
- * @param {Array} dishes Array of dishes
- * @param {string} query Search term
- * @returns {Array} Matching dishes
+ * Searches dishes matching name, description, or category (case and accent insensitive).
+ * @param {Array} dishes
+ * @param {string} query
+ * @returns {Array}
  */
 export function searchDishes(dishes, query) {
-  if (!dishes) return [];
-  if (!query) return dishes;
-  
-  const cleanQuery = query.trim().toLowerCase();
-  return dishes.filter(dish => 
-    dish.name.toLowerCase().includes(cleanQuery) || 
-    dish.description.toLowerCase().includes(cleanQuery)
-  );
+  if (!Array.isArray(dishes)) return [];
+  const cleanQuery = normalizeText(query);
+  if (!cleanQuery) return dishes;
+
+  return dishes.filter((dish) => {
+    const haystack = normalizeText(`${dish.name} ${dish.description} ${dish.badge ?? ''}`);
+    return haystack.includes(cleanQuery);
+  });
+}
+
+/**
+ * Returns normalized selectable variants/presentations for a dish.
+ * Supports explicit `variants` arrays as well as legacy `priceLarge`/`priceHalf`/`priceCorona` fields.
+ * @param {Object} dish
+ * @returns {Array<{id: string, label: string, price: number}>}
+ */
+export function getDishVariants(dish) {
+  if (!dish) return [];
+  if (Array.isArray(dish.variants) && dish.variants.length > 0) {
+    return dish.variants;
+  }
+
+  const variants = [{ id: dish.priceLarge ? 'personal' : 'estandar', label: dish.priceLarge ? 'Personal' : 'Estándar', price: dish.price }];
+
+  if (dish.priceLarge) {
+    variants.push({ id: 'familiar', label: 'Familiar', price: dish.priceLarge });
+  }
+  if (dish.priceHalf) {
+    variants[0] = { id: 'jarra', label: 'Jarra', price: dish.price };
+    variants.push({ id: 'media', label: 'Media', price: dish.priceHalf });
+  }
+  if (dish.priceCorona) {
+    variants[0] = { id: 'clasica', label: 'Clásica', price: dish.price };
+    variants.push({ id: 'corona', label: 'Con Corona', price: dish.priceCorona });
+  }
+
+  return variants;
 }

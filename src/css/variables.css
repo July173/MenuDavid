@@ -1,41 +1,77 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+/* Custom CSS properties & animated stage color tokens */
+
+@property --hero-stage {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #17120c;
+}
+
+@property --hero-glow {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #4a3518;
+}
+
+@property --hero-accent {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #d4af37;
+}
 
 :root {
-  /* Color Palette */
   --color-gold: #D4AF37;
   --color-gold-dark: #AA882C;
   --color-gold-light: #F3E5AB;
-  
+
   --color-bg-dark: #0A0E17;
   --color-bg-card: #121824;
   --color-bg-accent: #1B2336;
-  
+
   --color-text-light: #F8FAFC;
   --color-text-muted: #94A3B8;
-  
+
   --color-accent-blue: #1E3A8A;
   --color-accent-blue-hover: #1D4ED8;
   --color-whatsapp: #25D366;
-  
-  /* Fonts */
-  --font-serif: 'Playfair Display', serif;
-  --font-sans: 'Montserrat', sans-serif;
-  
-  /* Borders & Shadows */
-  --border-gold-accent: 1px solid rgba(212, 175, 55, 0.2);
-  --border-gold-focus: 1px solid rgba(212, 175, 55, 0.6);
-  --shadow-premium: 0 10px 30px -15px rgba(2, 6, 23, 0.7);
-  --shadow-gold-glow: 0 0 15px rgba(212, 175, 55, 0.15);
+
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Montserrat', system-ui, sans-serif;
+  --font-display: 'League Gothic', 'Arial Narrow', Impact, sans-serif;
+
+  --border-gold-accent: 1px solid rgba(212, 175, 55, 0.22);
+  --border-gold-focus: 1px solid rgba(212, 175, 55, 0.65);
+  --shadow-premium: 0 14px 36px -16px rgba(2, 6, 23, 0.8);
+  --shadow-gold-glow: 0 0 20px rgba(212, 175, 55, 0.16);
 }
 
+html,
 body {
   background-color: var(--color-bg-dark);
   color: var(--color-text-light);
   font-family: var(--font-sans);
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
-/* Elegant Headings */
-h1, h2, h3, h4, .font-serif-elegant {
+h1,
+h2,
+h3,
+h4,
+.font-serif-elegant {
   font-family: var(--font-serif);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
